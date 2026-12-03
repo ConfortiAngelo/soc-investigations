@@ -1,0 +1,18 @@
+type,value,context
+email,john[@]hatmakereurope[.]xyz,1005 sender
+domain,hatmakereurope[.]xyz,"1005 sender domain, CLEAN in TryDetectThis"
+filename,ImportantInvoice-Febrary.zip,"1005 attachment, Clean in TryDetectThis"
+md5,332ffb18aa5c12126e4befd02388a6be,1005 ZIP
+sha256,145bb70abd0cc625f4a7add8cfb08982c39c4573470c8b87db41d755bd2f9ea0,1005 ZIP
+filename,invioce.pdf.lnk,"1005 shortcut inside the ZIP, Malicious in TryDetectThis"
+md5,ed1dc2d678743fcbedf0d743e27d0362,1005 LNK
+sha256,50e5bf8361df2442546f21e08b1561273f4ccc610258f622ac1a4b8ebf0a0386,1005 LNK
+domain,fashionindustrytrends[.]xyz,"1003/1004 campaign domain, CLEAN in TryDetectThis"
+email,leonard[@]fashionindustrytrends[.]xyz,1003 sender
+email,osman[@]fashionindustrytrends[.]xyz,1004 sender
+email,stone[@]fashionindustrytrends[.]xyz,"Sender, same campaign"
+email,gerard[@]fashionindustrytrends[.]xyz,Recipient of the outbound email from Safa Prince
+email,mejia[@]fashionindustrytrends[.]xyz,Recipient of the outbound email from Ashwin Johnston
+domain,trendymillineryco[.]me,"1000 sender domain, CLEAN in TryDetectThis"
+email,eileen[@]trendymillineryco[.]me,1000 sender
+email,lucie[@]trendymillineryco[.]me,Recipient of the outbound email from the support mailbox
